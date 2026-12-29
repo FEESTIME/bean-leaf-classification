@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "angular_leaf_spot",
+    "bean_rust",
+    "healthy"
+  ],
+  "train": 1034,
+  "validation": 133,
+  "test": 128,
+  "skipped": [
+    0,
+    0,
+    0
+  ],
+  "best_validation_accuracy": 0.8721804511278195,
+  "test_accuracy": 0.8046875,
+  "test_macro_f1": 0.7957207474776808
+}
