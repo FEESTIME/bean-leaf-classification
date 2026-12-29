@@ -1,0 +1,9 @@
+                   precision    recall  f1-score   support
+
+angular_leaf_spot       0.74      0.93      0.82        43
+        bean_rust       0.86      0.56      0.68        43
+          healthy       0.85      0.93      0.89        42
+
+         accuracy                           0.80       128
+        macro avg       0.82      0.81      0.80       128
+     weighted avg       0.81      0.80      0.80       128
